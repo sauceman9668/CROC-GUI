@@ -30,7 +30,7 @@ A simple cross-platform graphical frontend for [croc](https://github.com/schollz
 If croc is not in your PATH, open **Options → Environment** and set the **Croc executable path**.
 
 ## Build from source
-### Prerequisites
+### Prerequisites 
 - Go 1.22+
 - Fyne dependencies for your platform: https://docs.fyne.io/started/
 
