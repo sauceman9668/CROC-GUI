@@ -1,0 +1,4 @@
+d3d7f2883fc715ed9eb7f2d562ec81e1d54f14100925fe2c30d76d42e45c5771  croc-gui-linux-amd64.tar.gz
+2a1cd17eaec1771c2df60eff70bc7a286720459a87d03529e8a4de1e230b5235  croc-gui-linux-arm64.tar.gz
+15af39f4e299696472df84c63fa73baa57240503ca55236bdcd262caeca1a9c3  croc-gui-windows-amd64.zip
+ecc25d0ef97a24eb43fe55e540197f15b349a6326fdc3b79f1f3497c9f786e6c  croc-gui-windows-arm64.zip
